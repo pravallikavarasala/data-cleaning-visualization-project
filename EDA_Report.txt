@@ -1,0 +1,8 @@
+EDA REPORT
+
+1. Dataset contains 150 rows
+2. Dataset has 5 columns
+3. No missing values found
+4. Positive correlation observed
+5. Histogram shows data distribution
+6. Boxplot shows few outliers
